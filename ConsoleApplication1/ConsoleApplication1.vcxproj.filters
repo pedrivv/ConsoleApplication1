@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\include">
+      <UniqueIdentifier>{cbe5eeae-b6b5-463e-ada2-d316180fdeed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\include\IO">
+      <UniqueIdentifier>{de32c148-e1bc-4abe-b55d-f9daac31d766}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\include\Vmi">
+      <UniqueIdentifier>{19fc5c6a-6f3b-44e1-b7a5-9f6bd376d2ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src">
+      <UniqueIdentifier>{7eb6c769-af77-408a-8843-92346c35e90a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\Vmi">
+      <UniqueIdentifier>{32f4546f-c86e-42fb-b3ff-6157085985cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\IO">
+      <UniqueIdentifier>{2ac0acdc-bd9a-4f91-97b9-a01af64e3eab}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MemVM.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Vmi\Vmi.cpp">
+      <Filter>Source Files\src\Vmi</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\IO\Mmf.cpp">
+      <Filter>Source Files\src\IO</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="MemVM.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Offsets.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf_Manage.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf_Read.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf_Types.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf_Utils.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\IO\Mmf_Write.h">
+      <Filter>Source Files\include\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\Vmi\Vmi.h">
+      <Filter>Source Files\include\Vmi</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\Vmi\Vmi_Manage.h">
+      <Filter>Source Files\include\Vmi</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\Vmi\Vmi_Types.h">
+      <Filter>Source Files\include\Vmi</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
